@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MD Rokonuzzaman Nur - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- top navigation bar -->
+    <div class="top-bar">
+        <h2 class="logo"><span class="logo-dot">●</span> Rokon.Nur</h2>
+        <div class="nav-links">
+            <a href="#home" class="nav-link active" onclick="setActive(this)">Home</a>
+            <a href="#about" class="nav-link" onclick="setActive(this)">About</a>
+            <a href="#skills" class="nav-link" onclick="setActive(this)">Skills</a>
+            <a href="#projects" class="nav-link" onclick="setActive(this)">Projects</a>
+            <a href="#contact" class="nav-link" onclick="setActive(this)">Contact</a>
+        </div>
+    </div>
+
+    <!-- hero section -->
+    <div class="hero-box" id="home">
+
+        <div class="hero-text">
+            <p class="title-tag">// hello world</p>
+            <h1 class="my-name">Hi, I'm <span class="accent">Rokonuzzaman Nur</span></h1>
+            <h2 class="role-text" id="greeting">Web Developer</h2>
+            <p class="intro-text">
+                I'm a Computer Science student at Varendra University, Bangladesh. I build
+                clean, mobile-friendly websites with HTML, CSS and JavaScript for businesses
+                ranging from a Bangladeshi supplement brand to a US-based SaaS.
+            </p>
+            <div class="btn-row">
+                <a href="#projects" class="glow-btn" onclick="setActive(document.querySelectorAll('.nav-link')[3])">View My Work →</a>
+                <a href="#contact" class="ghost-btn" onclick="setActive(document.querySelectorAll('.nav-link')[4])">Contact Me</a>
+            </div>
+        </div>
+
+        <div class="hero-right">
+            <div class="profile-ring">
+                <div class="profile-inner">
+                    <img src="me.jpg" alt="MD Rokonuzzaman Nur" class="profile-pic">
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- stats row -->
+    <div class="stats-row">
+        <div class="stat-item">
+            <h2 class="stat-num">4</h2>
+            <p class="stat-label">Live Projects</p>
+        </div>
+        <div class="stat-item">
+            <h2 class="stat-num">1+</h2>
+            <p class="stat-label">Years Coding</p>
+        </div>
+        <div class="stat-item">
+            <h2 class="stat-num">6</h2>
+            <p class="stat-label">Tech Skills</p>
+        </div>
+        <div class="stat-item">
+            <h2 class="stat-num">2</h2>
+            <p class="stat-label">Countries Served</p>
+        </div>
+    </div>
+
+    <!-- about section -->
+    <div class="about-box" id="about">
+        <p class="section-tag">/ ABOUT ME</p>
+        <h2 class="section-title">A Little About <span class="accent">Me</span></h2>
+        <p class="about-text">
+            My name is MD Rokonuzzaman Nur and I'm studying Computer Science at Varendra
+            University in Rajshahi, Bangladesh. I started learning web development because
+            I wanted to turn ideas into real, working websites, not just read about them
+            in a textbook.
+        </p>
+        <p class="about-text">
+            Over the past year I've worked on sites ranging from a local supplement brand
+            to an international SaaS marketing page. Each project taught me something
+            different, from designing product grids to shipping a site that actually
+            loads fast on real phones.
+        </p>
+    </div>
+
+    <!-- skills section -->
+    <div class="page-head" id="skills">
+        <p class="section-tag">/ MY SKILLS</p>
+        <h1 class="page-title">Tech I <span class="accent">Work</span> With</h1>
+        <p class="page-info">Here are the technical skills I have learned so far on my coding journey.</p>
+    </div>
+
+    <div class="skill-list">
+
+        <div class="skill-card">
+            <div class="skill-icon">&lt;/&gt;</div>
+            <h3 class="skill-name">HTML</h3>
+            <p class="skill-desc">I build webpage layouts with semantic tags like header, nav, section, form and table.</p>
+            <div class="skill-bar"><div class="bar-fill" style="width:90%;"></div></div>
+            <p class="skill-level">90%</p>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-icon">{ }</div>
+            <h3 class="skill-name">CSS</h3>
+            <p class="skill-desc">I style pages with custom colors, fonts, flexbox and media queries for mobile and desktop.</p>
+            <div class="skill-bar"><div class="bar-fill" style="width:85%;"></div></div>
+            <p class="skill-level">85%</p>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-icon">JS</div>
+            <h3 class="skill-name">JavaScript</h3>
+            <p class="skill-desc">I use vanilla JS for DOM updates, form validation, dynamic content and event handling.</p>
+            <div class="skill-bar"><div class="bar-fill" style="width:60%;"></div></div>
+            <p class="skill-level">60%</p>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-icon">▢</div>
+            <h3 class="skill-name">Responsive Design</h3>
+            <p class="skill-desc">Every site I build is tested on mobile, tablet and desktop using media queries and flexible layouts.</p>
+            <div class="skill-bar"><div class="bar-fill" style="width:80%;"></div></div>
+            <p class="skill-level">80%</p>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-icon">git</div>
+            <h3 class="skill-name">Git &amp; GitHub</h3>
+            <p class="skill-desc">I version my projects with Git and push them to GitHub. I'm comfortable with add, commit, push, pull and basic branching.</p>
+            <div class="skill-bar"><div class="bar-fill" style="width:65%;"></div></div>
+            <p class="skill-level">65%</p>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-icon">www</div>
+            <h3 class="skill-name">Hosting &amp; Domains</h3>
+            <p class="skill-desc">I've set up custom domains, configured DNS and deployed sites to live URLs on shared hosting and GitHub Pages.</p>
+            <div class="skill-bar"><div class="bar-fill" style="width:60%;"></div></div>
+            <p class="skill-level">60%</p>
+        </div>
+
+    </div>
+
+    <!-- projects section -->
+    <div class="page-head" id="projects">
+        <p class="section-tag">/ MY WORK</p>
+        <h1 class="page-title">Featured <span class="accent">Projects</span></h1>
+        <p class="page-info">Here are some of the projects I have worked on. Click any project to see more.</p>
+    </div>
+
+    <div class="project-box">
+
+        <!-- project 1 -->
+        <div class="project-card">
+            <div class="project-top">
+                <span class="project-num">01</span>
+                <span class="project-status">Live</span>
+            </div>
+            <h2 class="project-title">Hitch Fit Supplements</h2>
+            <p class="project-desc">
+                An e-commerce style website for a fitness supplement brand in Bangladesh.
+                The homepage has a hero banner, a best-selling products grid, an about
+                section and a newsletter signup. Prices are shown in BDT and the layout
+                adapts to mobile and desktop.
+            </p>
+            <div class="tag-row">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">E-commerce</span>
+                <span class="tag">Responsive</span>
+            </div>
+            <a href="https://hitchfitsupplements.com/" target="_blank" class="glow-btn small-btn">View Project →</a>
+        </div>
+
+        <!-- project 2 -->
+        <div class="project-card">
+            <div class="project-top">
+                <span class="project-num">02</span>
+                <span class="project-status">Live</span>
+            </div>
+            <h2 class="project-title">Habana Brisa</h2>
+            <p class="project-desc">
+                A multi-page website for a reef-friendly sunscreen brand based in Florida.
+                The site organizes products by SPF and formulation, with a wholesale page
+                and a blog. Focus was on clean product presentation and clear navigation
+                for non-technical visitors.
+            </p>
+            <div class="tag-row">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">E-commerce</span>
+                <span class="tag">Multi-page</span>
+            </div>
+            <a href="https://habanabrisa.com/" target="_blank" class="glow-btn small-btn">View Project →</a>
+        </div>
+
+        <!-- project 3 -->
+        <div class="project-card">
+            <div class="project-top">
+                <span class="project-num">03</span>
+                <span class="project-status">Live</span>
+            </div>
+            <h2 class="project-title">The Mobile Barkery</h2>
+            <p class="project-desc">
+                An online storefront for a mobile dog-treat business in Southern California.
+                The site lists handmade cookies and natural chews, shows the truck's
+                schedule for farmers markets, and explains private event catering.
+            </p>
+            <div class="tag-row">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">Small Business</span>
+                <span class="tag">E-commerce</span>
+            </div>
+            <a href="https://themobilebarkery.com/" target="_blank" class="glow-btn small-btn">View Project →</a>
+        </div>
+
+        <!-- project 4 -->
+        <div class="project-card">
+            <div class="project-top">
+                <span class="project-num">04</span>
+                <span class="project-status">Live</span>
+            </div>
+            <h2 class="project-title">Client Dispute Manager Software</h2>
+            <p class="project-desc">
+                A marketing website for a SaaS platform built for credit repair professionals.
+                The pages explain the dispute automation workflow, feature set and target
+                audience: loan officers, real estate agents and repair specialists. Focus
+                was on conversion-oriented copy and section flow.
+            </p>
+            <div class="tag-row">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">SaaS</span>
+                <span class="tag">Marketing Site</span>
+            </div>
+            <a href="https://clientdisputemanagersoftware.com/" target="_blank" class="glow-btn small-btn">View Project →</a>
+        </div>
+
+    </div>
+
+    <!-- contact section -->
+    <div class="page-head" id="contact">
+        <p class="section-tag">/ GET IN TOUCH</p>
+        <h1 class="page-title">Let's <span class="accent">Connect</span></h1>
+        <p class="page-info">Have a project in mind or just want to say hi? Drop me a message below.</p>
+    </div>
+
+    <div class="contact-row">
+
+        <!-- left: info -->
+        <div class="contact-info">
+            <h2 class="info-title">Contact Info</h2>
+
+            <div class="info-line">
+                <div class="info-icon">@</div>
+                <div>
+                    <p class="info-label">EMAIL</p>
+                    <p class="info-value">232311170@vu.edu.bd</p>
+                </div>
+            </div>
+
+            <div class="info-line">
+                <div class="info-icon">☎</div>
+                <div>
+                    <p class="info-label">PHONE</p>
+                    <p class="info-value">+880 1723-960322</p>
+                </div>
+            </div>
+
+            <div class="info-line">
+                <div class="info-icon">⌖</div>
+                <div>
+                    <p class="info-label">LOCATION</p>
+                    <p class="info-value">Rajshahi, Bangladesh</p>
+                </div>
+            </div>
+
+            <h3 class="social-title">Find Me On</h3>
+            <div class="social-row">
+                <a href="https://github.com/rokonrj403/" target="_blank" class="social-btn">GitHub</a>
+            </div>
+        </div>
+
+        <!-- right: form -->
+        <div class="form-box">
+            <h2 class="info-title">Send a Message</h2>
+
+            <form id="myform" onsubmit="return sendMessage()">
+
+                <label for="name" class="label-text">Your Name</label>
+                <input type="text" id="name" class="input-box" placeholder="John Doe" required>
+
+                <label for="email" class="label-text">Your Email</label>
+                <input type="email" id="email" class="input-box" placeholder="john@example.com" required>
+
+                <label for="msg" class="label-text">Message</label>
+                <textarea id="msg" class="input-box" rows="5" placeholder="Type your message here..." required></textarea>
+
+                <button type="submit" class="glow-btn full-btn">Send Message →</button>
+            </form>
+        </div>
+
+    </div>
+
+    <!-- footer -->
+    <div class="footer">
+        <p>&copy; 2026 MD Rokonuzzaman Nur. All rights reserved.</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
